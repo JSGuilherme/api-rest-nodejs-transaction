@@ -1,0 +1,13 @@
+
+#Dependency directories
+node_modules
+
+#Database files
+db/*.db
+
+#Environment variables files
+.env
+.env.test
+
+#Build files
+build
